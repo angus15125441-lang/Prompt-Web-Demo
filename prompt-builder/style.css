@@ -1,0 +1,93 @@
+/* Car Design Prompt Builder - Custom Styles */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}
+
+/* Ensure text selection is visible */
+::selection {
+    background-color: #3b82f6;
+    color: white;
+}
+
+/* Smooth transitions for interactive elements */
+select, textarea, button {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Focus outline for accessibility */
+select:focus, textarea:focus {
+    outline: none;
+}
+
+/* Prevent text selection on button */
+button {
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Prompt preview styling */
+#promptPreview {
+    line-height: 1.7;
+    overflow-wrap: break-word;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+/* Animation for copy button feedback */
+@keyframes pulse-success {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.8;
+    }
+}
+
+button.success {
+    animation: pulse-success 0.3s ease-in-out;
+}
+
+/* Smooth gradient animation for header text */
+@keyframes gradient-shift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+h1 {
+    background-size: 200% 200%;
+    animation: gradient-shift 3s ease infinite;
+}
