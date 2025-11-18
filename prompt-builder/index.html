@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Design Prompt Builder</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 min-h-screen text-white">
+
+    <!-- Header -->
+    <header class="border-b border-slate-700 bg-slate-900/50 backdrop-blur-sm">
+        <div class="container mx-auto px-4 py-6">
+            <h1 class="text-3xl font-bold bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+                Car Design Prompt Builder
+            </h1>
+            <p class="text-slate-400 mt-2">
+                帮你快速组合生成式汽车设计的英文提示词
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+            <!-- Left Panel: Configuration -->
+            <div class="bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-700 shadow-xl">
+                <h2 class="text-xl font-semibold mb-6 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+                    </svg>
+                    Configuration Panel
+                </h2>
+
+                <!-- Car Type -->
+                <div class="mb-5">
+                    <label class="block text-sm font-medium text-slate-300 mb-2">
+                        车型类型 / Car Type
+                    </label>
+                    <select id="carType" class="w-full bg-slate-700 border border-slate-600 rounded-lg px-4 py-2.5 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition">
+                        <option value="sedan">Sedan (轿车)</option>
+                        <option value="SUV">SUV (运动型多用途车)</option>
+                        <option value="pickup truck">Pickup Truck (皮卡)</option>
+                        <option value="coupe">Coupe (双门跑车)</option>
+                        <option value="sports car">Sports Car (跑车)</option>
+                        <option value="electric concept car">Electric Concept Car (电动概念车)</option>
+                        <option value="crossover">Crossover (跨界车)</option>
+                        <option value="luxury sedan">Luxury Sedan (豪华轿车)</option>
+                        <option value="hypercar">Hypercar (超级跑车)</option>
+                    </select>
+                </div>
+
+                <!-- View Angle -->
+                <div class="mb-5">
+                    <label class="block text-sm font-medium text-slate-300 mb-2">
+                        视角 / View Angle
+                    </label>
+                    <select id="viewAngle" class="w-full bg-slate-700 border border-slate-600 rounded-lg px-4 py-2.5 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition">
+                        <option value="front 3/4 view">Front 3/4 View (前四分之三视角)</option>
+                        <option value="rear 3/4 view">Rear 3/4 View (后四分之三视角)</option>
+                        <option value="side profile view">Side Profile View (侧面轮廓)</option>
+                        <option value="top-down view">Top-down View (俯视图)</option>
+                        <option value="dynamic angle">Dynamic Angle (动态角度)</option>
+                        <option value="low angle shot">Low Angle Shot (低角度拍摄)</option>
+                        <option value="isometric view">Isometric View (等角视图)</option>
+                    </select>
+                </div>
+
+                <!-- Design Style -->
+                <div class="mb-5">
+                    <label class="block text-sm font-medium text-slate-300 mb-2">
+                        设计风格 / Design Style
+                    </label>
+                    <select id="designStyle" class="w-full bg-slate-700 border border-slate-600 rounded-lg px-4 py-2.5 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition">
+                        <option value="futuristic">Futuristic (未来主义)</option>
+                        <option value="minimalist">Minimalist (极简主义)</option>
+                        <option value="muscular">Muscular (肌肉感)</option>
+                        <option value="retro">Retro (复古)</option>
+                        <option value="elegant">Elegant (优雅)</option>
+                        <option value="aggressive">Aggressive (激进)</option>
+                        <option value="aerodynamic">Aerodynamic (空气动力学)</option>
+                        <option value="luxury">Luxury (奢华)</option>
+                        <option value="sporty">Sporty (运动风)</option>
+                    </select>
+                </div>
+
+                <!-- Environment & Lighting -->
+                <div class="mb-5">
+                    <label class="block text-sm font-medium text-slate-300 mb-2">
+                        环境与光照 / Environment & Lighting
+                    </label>
+                    <select id="environment" class="w-full bg-slate-700 border border-slate-600 rounded-lg px-4 py-2.5 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition">
+                        <option value="studio lighting with dark background">Studio Lighting (影棚灯光)</option>
+                        <option value="city night scene with neon lights">City Night (城市夜景)</option>
+                        <option value="desert sunset with golden hour light">Desert Sunset (沙漠日落)</option>
+                        <option value="mountain road with natural light">Mountain Road (山路)</option>
+                        <option value="modern showroom with soft lighting">Modern Showroom (现代展厅)</option>
+                        <option value="dramatic lighting with volumetric fog">Dramatic Lighting (戏剧性灯光)</option>
+                        <option value="sunrise on coastal highway">Coastal Sunrise (海岸日出)</option>
+                        <option value="cyberpunk city with rain">Cyberpunk City (赛博朋克城市)</option>
+                    </select>
+                </div>
+
+                <!-- Additional Details -->
+                <div class="mb-5">
+                    <label class="block text-sm font-medium text-slate-300 mb-2">
+                        细节补充 / Additional Details
+                    </label>
+                    <textarea
+                        id="additionalDetails"
+                        rows="3"
+                        class="w-full bg-slate-700 border border-slate-600 rounded-lg px-4 py-2.5 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition resize-none"
+                        placeholder="例如: carbon fiber body, LED headlights, chrome accents..."
+                    ></textarea>
+                </div>
+            </div>
+
+            <!-- Right Panel: Prompt Preview -->
+            <div class="space-y-6">
+                <!-- Generated Prompt -->
+                <div class="bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-700 shadow-xl">
+                    <h2 class="text-xl font-semibold mb-4 flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                        Generated Prompt
+                    </h2>
+
+                    <div class="bg-slate-900/70 rounded-lg p-4 border border-slate-600 mb-4 min-h-[200px]">
+                        <pre id="promptPreview" class="text-slate-200 whitespace-pre-wrap font-mono text-sm leading-relaxed"></pre>
+                    </div>
+
+                    <button
+                        id="copyButton"
+                        class="w-full bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white font-semibold py-3 px-6 rounded-lg transition-all duration-200 transform hover:scale-105 active:scale-95 flex items-center justify-center gap-2"
+                    >
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                        </svg>
+                        <span id="buttonText">Copy to Clipboard</span>
+                    </button>
+                </div>
+
+                <!-- Image Preview Placeholder -->
+                <div class="bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-700 shadow-xl">
+                    <h2 class="text-xl font-semibold mb-4 flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                        </svg>
+                        Image Preview
+                    </h2>
+                    <div class="bg-slate-900/70 rounded-lg border-2 border-dashed border-slate-600 flex items-center justify-center" style="min-height: 250px;">
+                        <div class="text-center text-slate-400">
+                            <svg class="w-16 h-16 mx-auto mb-3 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <p class="font-medium">Image Preview - Coming Soon</p>
+                            <p class="text-sm mt-2">这里未来接入图像生成预览</p>
+                            <p class="text-xs mt-3 text-slate-500">Support: Midjourney / DALL-E / Stable Diffusion</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-700 mt-12 py-6 text-center text-slate-500 text-sm">
+        <p>Car Design Prompt Builder MVP | Built for AI-Generated Automotive Design</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
